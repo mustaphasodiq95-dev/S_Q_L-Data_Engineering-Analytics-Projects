@@ -1,5 +1,5 @@
 # Exploratory Data Analysis
-![Project Overview](/Pictures\1_1_Project1_EDA.png)
+![Project Overview](/Pictures/1_1_Project1_EDA.png)
 A SQL project analyzing the data engineer job market using real world job posting data. It demonstartes my ability to **write production-qulaity analytical SQL, design efficient queries, and turn business questions into data-driven insights**
 
 ## Exceutive Summary
