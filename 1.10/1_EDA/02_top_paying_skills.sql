@@ -74,3 +74,4 @@ Takeaway: While the very top-paying skill (Rust) still has less demand than majo
 │ ansible    │      148798.0 │          475 │
 │ jupyter    │      147500.0 │          400 │
 └────────────┴───────────────┴──────────────┘
+
