@@ -15,9 +15,6 @@ DROP TABLE IF EXISTS company_dim;
 CREATE TABLE company_dim (
     company_id INTEGER PRIMARY KEY,
     name VARCHAR,
-    link VARCHAR,
-    link_google VARCHAR,
-    thumbnail VARCHAR
 );
 
 -- Create skills_dim table
@@ -59,3 +56,5 @@ CREATE TABLE skills_job_dim (
 
 -- Verify tables were created
 SHOW TABLES;
+
+--- .read cd 1.10/2_DW_Mart_Build
