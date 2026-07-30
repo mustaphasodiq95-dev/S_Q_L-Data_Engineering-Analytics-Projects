@@ -57,4 +57,4 @@ CREATE TABLE skills_job_dim (
 -- Verify tables were created
 SHOW TABLES;
 
---- .read cd 1.10/2_DW_Mart_Build
+--- .read 01_create_tables_dw.sql
