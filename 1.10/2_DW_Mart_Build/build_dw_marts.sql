@@ -9,3 +9,5 @@
 
 --- Step 3: Mart - Create flat mart
 .read 03_create_flat_mart.sql
+
+.read 04_Skills_mart.sql
